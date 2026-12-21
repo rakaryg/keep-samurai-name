@@ -1,0 +1,4 @@
+k_chrysanthemum_throne = {
+    posthumous_regnal_male_names = { }
+    posthumous_regnal_female_names = { }
+}
