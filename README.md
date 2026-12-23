@@ -1,10 +1,10 @@
-# Tenno Name Unchanged
+# Keep Samurai Name
 
 A lightweight modification for **Crusader Kings III**.
 
 ## Overview
 
-In Crusader Kings III, holders of the Chrysanthemum title are assigned posthumous names upon death. **Tenno Name Unchanged** alters this behavior by preserving the character's original name after their passing.
+In Crusader Kings III, holders of the Chrysanthemum title are assigned posthumous names upon death. **Keep Samurai Name** alters this behavior by preserving the character's original name after their passing.
 
 ## Purpose
 
@@ -17,4 +17,4 @@ The primary objective of this mod is to ensure that the holder of the Chrysanthe
    - **Windows:** `Documents\Paradox Interactive\Crusader Kings III\mod`
    - **Linux:** `~/.local/share/Paradox Interactive/Crusader Kings III/mod`
    - **macOS:** `~/Documents/Paradox Interactive/Crusader Kings III/mod`
-3. Enable **Tenno Name Unchanged** in the Crusader Kings III launcher before starting the game.
+3. Enable **Keep Samurai Name** in the Crusader Kings III launcher before starting the game.
